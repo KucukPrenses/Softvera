@@ -1,0 +1,9 @@
+RewriteEngine On
+RewriteBase /
+
+# Dosya veya klasör mevcutsa yönlendirme yapma
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+
+# Diğer her şeyi index.html'e yönlendir
+RewriteRule . /index.html [L]
